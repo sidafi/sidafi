@@ -3,7 +3,7 @@
 Industrial Informatics student at Politeknik Manufaktur Bandung.<br>
 I build systems that connect hardware and software.
 
-[Portfolio](https://sidafi.github.io/Portofolio/) · [LinkedIn](https://www.linkedin.com/in/muhammad-daffi-izzuddin-36b492319) · [Email](mailto:izzudindaffi@gmail.com)
+[Portfolio](https://sidafi.github.io/Portofolio/) · [LinkedIn](https://www.linkedin.com/in/muhammad-daffi-izzuddin-36b492319) · [Email](mailto:izzuddinmuhammaddaffi@gmail.com)
 
 ---
 
